@@ -6341,3 +6341,85 @@
 2026-11-30T06:39:08+00:00 INFO    [run=a73ea9d6817b423f9c3f91b7ad45dfee phase=speed_test event=progress.updated] 测速  75/351 (21%)  有效 9  失败 66  滑县新闻
 2026-11-30T06:40:14+00:00 INFO    [run=a73ea9d6817b423f9c3f91b7ad45dfee phase=speed_test event=progress.updated] 测速  76/351 (21%)  有效 9  失败 67  洛阳科教
 2026-11-30T06:45:55+00:00 INFO    [run=a73ea9d6817b423f9c3f91b7ad45dfee phase=speed_test event=progress.updated] 测速  77/351 (21%)  有效 9  失败 68  洛阳文旅
+2026-12-19T01:21:13+00:00 INFO    [event=application.started] IPTV-API 版本: 3.1.0 (构建时间: 2026-10-13 14:57:21)
+2026-12-19T01:21:14+00:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-12-19T01:21:16+00:00 INFO    [phase=prepare event=network.ipv6.supported] 当前网络支持IPv6！
+2026-12-19T01:21:16+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 1.86 GB，并发: 测速 5、媒体探测 1、源抓取 3
+2026-12-19T01:21:17+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 5，台标 21
+2026-12-19T01:21:17+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=fetch event=sources.subscribe.summary] 订阅源数量：0，订阅白名单数量：0，停用地址数量：53，有效总数量：0
+2026-12-19T01:21:17+00:00 WARNING [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=fetch event=sources.subscribe.empty] 没有找到有效的订阅地址，请检查文件：config/subscribe.txt，需要添加订阅地址后才能获取订阅源！
+2026-12-19T01:21:17+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=fetch event=sources.epg.summary] EPG源数量：0，EPG白名单数量：0，停用地址数量：6，有效总数量：0
+2026-12-19T01:21:17+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=aggregate event=channels.aggregated] 频道数据聚合完成：1942 个频道，376 个接口（IPv4 200 / IPv6 176）
+2026-12-19T01:21:17+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=speed_test event=speed_test.planned] 总接口数量: 351, 需要进行测速的接口数量: 351
+2026-12-19T01:21:17+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=speed_test event=progress.started] 测速  0/351
+2026-12-19T01:21:20+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=speed_test event=progress.updated] 测速  1/351 (0%)  有效 0  失败 1  CCTV-7 国防军事
+2026-12-19T01:21:49+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=speed_test event=progress.updated] 测速  36/351 (10%)  有效 10  失败 26  湖北卫视
+2026-12-19T01:22:01+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=speed_test event=progress.updated] 测速  71/351 (20%)  有效 12  失败 59  荥阳综合
+2026-12-19T01:22:12+00:00 INFO    [run=498b3ba75dec4ad0b225a9a5951cfcdf phase=speed_test event=progress.updated] 测速  106/351 (30%)  有效 31  失败 75  浙江经视
+2026-12-19T01:24:47+00:00 INFO    [event=application.started] IPTV-API 版本: 3.1.0 (构建时间: 2026-10-13 14:57:21)
+2026-12-19T01:24:51+00:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-12-19T01:25:02+00:00 WARNING [phase=prepare event=network.ipv6.unsupported] 当前网络不支持IPv6，别担心，IPv6的结果会被保存下来
+2026-12-19T01:25:03+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 1.86 GB，并发: 测速 5、媒体探测 1、源抓取 3
+2026-12-19T01:25:03+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 5，台标 21
+2026-12-19T01:25:03+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=fetch event=sources.subscribe.summary] 订阅源数量：0，订阅白名单数量：0，停用地址数量：53，有效总数量：0
+2026-12-19T01:25:03+00:00 WARNING [run=b5e997f37767489dbf058e9736733fd0 phase=fetch event=sources.subscribe.empty] 没有找到有效的订阅地址，请检查文件：config/subscribe.txt，需要添加订阅地址后才能获取订阅源！
+2026-12-19T01:25:03+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=fetch event=sources.epg.summary] EPG源数量：0，EPG白名单数量：0，停用地址数量：6，有效总数量：0
+2026-12-19T01:25:03+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=aggregate event=channels.aggregated] 频道数据聚合完成：1942 个频道，376 个接口（IPv4 200 / IPv6 176）
+2026-12-19T01:25:03+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=speed_test.planned] 总接口数量: 351, 需要进行测速的接口数量: 191
+2026-12-19T01:25:03+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.started] 测速  0/191
+2026-12-19T01:25:11+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  1/191 (0%)  有效 0  失败 1  CCTV-1 综合
+2026-12-19T01:25:28+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  20/191 (10%)  有效 0  失败 20  CCTV-怀旧剧场
+2026-12-19T01:25:46+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  39/191 (20%)  有效 0  失败 39  深圳卫视
+2026-12-19T01:26:11+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  58/191 (30%)  有效 0  失败 58  之江纪录
+2026-12-19T01:26:41+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  73/191 (38%)  有效 0  失败 73  龙泉新闻综合
+2026-12-19T01:27:11+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  91/191 (47%)  有效 0  失败 91  新昌新闻综合
+2026-12-19T01:27:22+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  109/191 (57%)  有效 10  失败 99  宜兴紫砂
+2026-12-19T01:27:33+00:00 INFO    [run=b5e997f37767489dbf058e9736733fd0 phase=speed_test event=progress.updated] 测速  128/191 (67%)  有效 23  失败 105  井研综合
+2026-12-19T01:28:51+00:00 INFO    [event=application.started] IPTV-API 版本: 3.1.0 (构建时间: 2026-10-13 14:57:21)
+2026-12-19T01:28:51+00:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-12-19T01:28:52+00:00 INFO    [phase=prepare event=network.ipv6.supported] 当前网络支持IPv6！
+2026-12-19T01:28:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 1.86 GB，并发: 测速 5、媒体探测 1、源抓取 3
+2026-12-19T01:28:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 5，台标 21
+2026-12-19T01:28:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=fetch event=sources.subscribe.summary] 订阅源数量：0，订阅白名单数量：0，停用地址数量：53，有效总数量：0
+2026-12-19T01:28:54+00:00 WARNING [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=fetch event=sources.subscribe.empty] 没有找到有效的订阅地址，请检查文件：config/subscribe.txt，需要添加订阅地址后才能获取订阅源！
+2026-12-19T01:28:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=fetch event=sources.epg.summary] EPG源数量：0，EPG白名单数量：0，停用地址数量：6，有效总数量：0
+2026-12-19T01:28:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=aggregate event=channels.aggregated] 频道数据聚合完成：1942 个频道，376 个接口（IPv4 200 / IPv6 176）
+2026-12-19T01:28:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=speed_test.planned] 总接口数量: 351, 需要进行测速的接口数量: 351
+2026-12-19T01:28:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.started] 测速  0/351
+2026-12-19T01:28:57+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.updated] 测速  1/351 (0%)  有效 0  失败 1  CCTV-7 国防军事
+2026-12-19T01:29:28+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.updated] 测速  33/351 (9%)  有效 7  失败 26  CGTN-Français （CGTN法语）
+2026-12-19T01:29:54+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.updated] 测速  67/351 (19%)  有效 8  失败 59  西华综合
+2026-12-19T01:30:05+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.updated] 测速  102/351 (29%)  有效 24  失败 78  浙江少儿
+2026-12-19T01:30:16+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.updated] 测速  137/351 (39%)  有效 59  失败 78  普陀电视台
+2026-12-19T01:30:28+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.updated] 测速  172/351 (49%)  有效 89  失败 83  常熟民生
+2026-12-19T01:30:51+00:00 INFO    [run=e88e97bccf0d4c3c9d3156c8bd69c528 phase=speed_test event=progress.updated] 测速  208/351 (59%)  有效 109  失败 99  天津都市
+2026-12-19T01:31:40+00:00 INFO    [event=application.started] IPTV-API 版本: 3.1.0 (构建时间: 2026-10-13 14:57:21)
+2026-12-19T01:31:40+00:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-12-19T01:31:41+00:00 INFO    [phase=prepare event=network.ipv6.supported] 当前网络支持IPv6！
+2026-12-19T01:31:41+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 1.86 GB，并发: 测速 5、媒体探测 1、源抓取 3
+2026-12-19T01:31:42+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 5，台标 21
+2026-12-19T01:31:42+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=fetch event=sources.subscribe.summary] 订阅源数量：0，订阅白名单数量：0，停用地址数量：53，有效总数量：0
+2026-12-19T01:31:42+00:00 WARNING [run=251fa118bb1c407cafe49f7de1d5ac74 phase=fetch event=sources.subscribe.empty] 没有找到有效的订阅地址，请检查文件：config/subscribe.txt，需要添加订阅地址后才能获取订阅源！
+2026-12-19T01:31:42+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=fetch event=sources.epg.summary] EPG源数量：0，EPG白名单数量：0，停用地址数量：6，有效总数量：0
+2026-12-19T01:31:42+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=aggregate event=channels.aggregated] 频道数据聚合完成：1942 个频道，376 个接口（IPv4 200 / IPv6 176）
+2026-12-19T01:31:42+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=speed_test.planned] 总接口数量: 351, 需要进行测速的接口数量: 351
+2026-12-19T01:31:42+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.started] 测速  0/351
+2026-12-19T01:31:43+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  1/351 (0%)  有效 0  失败 1  CCTV-6 电影
+2026-12-19T01:32:13+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  32/351 (9%)  有效 5  失败 27  东南卫视（福建卫视）
+2026-12-19T01:32:23+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  67/351 (19%)  有效 9  失败 58  郏县综合
+2026-12-19T01:32:35+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  102/351 (29%)  有效 24  失败 78  浙江经济
+2026-12-19T01:32:54+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  137/351 (39%)  有效 57  失败 80  松阳综合
+2026-12-19T01:33:09+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  172/351 (49%)  有效 86  失败 86  常熟民生
+2026-12-19T01:33:30+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  208/351 (59%)  有效 105  失败 103  四川科教
+2026-12-19T01:33:54+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  243/351 (69%)  有效 127  失败 116  白银综合
+2026-12-19T01:34:16+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  278/351 (79%)  有效 143  失败 135  大宁综合
+2026-12-19T01:34:33+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  313/351 (89%)  有效 148  失败 165  电影_快意江湖
+2026-12-19T01:35:00+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  348/351 (99%)  有效 152  失败 196  纬来体育
+2026-12-19T01:35:02+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.updated] 测速  351/351 (100%)  有效 154  失败 197  潮流音乐
+2026-12-19T01:35:02+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=speed_test.artifacts_written] 测速明细已写入 output/log/speed_test.log，有效结果已写入 output/log/result.log
+2026-12-19T01:35:02+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=speed_test event=progress.finished] 测速  351/351  有效 154  失败 197
+2026-12-19T01:35:13+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=output event=output.written] 结果文件生成完成：更新 6 个文件
+2026-12-19T01:35:24+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=statistics event=statistics.finished] 频道统计完成：测试 351，有效 154
+2026-12-19T01:35:26+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=complete event=run.summary] 更新摘要
+2026-12-19T01:35:26+00:00 INFO    [run=251fa118bb1c407cafe49f7de1d5ac74 phase=complete event=run.finished] 更新完成！总耗时：03:44
+2026-12-19T01:35:27+00:00 INFO    [phase=schedule event=schedule.next_run] 下次更新时间: 2026-12-19 21:35:27
